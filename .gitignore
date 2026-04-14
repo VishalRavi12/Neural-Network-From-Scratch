@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.claude/
+.vscode/
+.idea/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Course-specific / submission artifacts
+project2_eas574_spring26.pdf
+project2_submission.zip
+report.docx
